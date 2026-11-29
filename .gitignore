@@ -1,0 +1,34 @@
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Données : ne jamais versionner de données réelles
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+exports/
+backups/
+
+# Dépendances et builds
+node_modules/
+dist/
+build/
+.next/
+.expo/
+coverage/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Éditeurs et systèmes
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+*.log
