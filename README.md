@@ -9,10 +9,12 @@ Application maison destinée à améliorer l'accompagnement naturopathique : sui
 ```
 loum-natura/
 ├── app/                 Code de l'application (pile technique à décider)
+├── design/              Jetons de la charte (tokens.json, tokens.css), logo
 ├── docs/
 │   ├── vision.md        Objectifs, utilisateurs, périmètre
 │   ├── fonctionnalites.md  Liste des fonctionnalités, priorisée
 │   ├── donnees-sante.md Règles RGPD / données de santé
+│   ├── charte-graphique.md  Charte graphique (couleurs, typos, ton)
 │   └── decisions/       Décisions d'architecture (ADR)
 └── .github/             Modèles d'issues et de pull requests
 ```

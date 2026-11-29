@@ -1,0 +1,85 @@
+/* Loum Natura — jetons de la charte graphique (source : design/tokens.json) */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Raleway:wght@400;700&display=swap');
+
+:root {
+  --fond: #ffffff;
+  --fond-creme: #f6f3e8;
+  --fond-gris: #f2f2f2;
+  --fond-logo: #f9f6f0;
+  --encre: #464646;
+  --encre-douce: #6c6c6c;
+  --taupe: #5e5a56;
+  --sur-taupe: #ffffff;
+  --encre-logo: #41403f;
+  --bordure: #e1dedb;
+  --sable: #cfc4b1;
+  --pivoine: #b34f50;
+  --sauge: #5d5e45;
+  --caramel: #8a6544;
+  --succes: #4f6b4a;
+  --attention: #8a5e12;
+  --erreur: #a2453b;
+  --info: #4a6478;
+  --font-titre: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-texte: Raleway, "Helvetica Neue", Arial, sans-serif;
+  --espace-1: 4px;
+  --espace-2: 8px;
+  --espace-3: 16px;
+  --espace-4: 24px;
+  --espace-5: 32px;
+  --espace-6: 48px;
+  --espace-7: 64px;
+  --arrondi-sm: 4px;
+  --arrondi-md: 8px;
+  --arrondi-lg: 16px;
+  --arrondi-pilule: 100px;
+  --ombre-douce: 0 2px 8px rgba(94, 90, 86, 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --fond: #1f1d1b;
+    --fond-creme: #2a2724;
+    --fond-gris: #2f2d2b;
+    --fond-logo: #2a2724;
+    --encre: #ede8dd;
+    --encre-douce: #b9b2a8;
+    --taupe: #d8cfc0;
+    --sur-taupe: #1f1d1b;
+    --encre-logo: #ede8dd;
+    --bordure: #3a3633;
+    --sable: #5a5248;
+    --pivoine: #e08a86;
+    --sauge: #a9aa8a;
+    --caramel: #c9a57e;
+    --succes: #8fb089;
+    --attention: #d9a94f;
+    --erreur: #e38d80;
+    --info: #8fb0c8;
+    --ombre-douce: 0 2px 8px rgba(0, 0, 0, 0.4);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --fond: #1f1d1b;
+  --fond-creme: #2a2724;
+  --fond-gris: #2f2d2b;
+  --fond-logo: #2a2724;
+  --encre: #ede8dd;
+  --encre-douce: #b9b2a8;
+  --taupe: #d8cfc0;
+  --sur-taupe: #1f1d1b;
+  --encre-logo: #ede8dd;
+  --bordure: #3a3633;
+  --sable: #5a5248;
+  --pivoine: #e08a86;
+  --sauge: #a9aa8a;
+  --caramel: #c9a57e;
+  --succes: #8fb089;
+  --attention: #d9a94f;
+  --erreur: #e38d80;
+  --info: #8fb0c8;
+  --ombre-douce: 0 2px 8px rgba(0, 0, 0, 0.4);
+  color-scheme: dark;
+}
